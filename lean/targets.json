@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-215935-46B3-KdVMomentumMapCriticalPointsAndValues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Determine all critical points of $\\Phi$ on $U$, that is, all $q\\in U$ with $\\operatorname{rank}_{\\mathbb R}d\\Phi_q<2$, and find all their critical values. For each real pair $(H,F)$, can membership in this set of critical values be characterized by the multiple nonreal roots of the separation polynomial\n$$\nP_{H,F}(\\lambda)=\\lambda H-F-c(\\lambda)?\n$$",
+          "title": "Critical points and values of the KdV momentum map in the complex region",
+          "value": "A classification identifies the levels of the finite-dimensional KdV reduction that contain critical points over the complex region and explains how separated spectral data detect them."
+        },
+        "zh": {
+          "statement": "确定 $\\Phi$ 在 $U$ 上的全部临界点，即满足 $\\operatorname{rank}_{\\mathbb R}d\\Phi_q<2$ 的所有 $q\\in U$，并求出它们的全部临界值。对每个实数对 $(H,F)$，能否通过分离多项式\n$$\nP_{H,F}(\\lambda)=\\lambda H-F-c(\\lambda)\n$$\n的非实重根，判定该数对是否属于上述临界值集？",
+          "title": "KdV 动量映射在复区的临界点与临界值",
+          "value": "这项分类确定 KdV 有限维约化中在复区含有临界点的能级，并说明如何用分离后的谱数据识别它们。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alexey V. Bolsinov",
+          "Andrey Yu. Konyaev",
+          "Vladimir S. Matveev"
+        ],
+        "locator": "Section 4.2, KdV equation, complex case, Problem 11, p. 30. Definitions in Sections 4.1 and 4.2, pp. 27–29.",
+        "path": "README.md",
+        "prior_credit": "The question is posed by Alexey V. Bolsinov, Andrey Yu. Konyaev and Vladimir S. Matveev in the first arXiv version, dated 28 November 2026.",
+        "revision": "416fb2327a92a21991db59ea16c1a54f27c686a7",
+        "sha256": "0dab71001b945fca53c3ce14fb683dc5cf966745442e036e7f7178f97f413947"
+      },
+      "state": "preparing",
+      "target_digest": "c1dd0ec5da6edd5c4a3db0f2134f6e9c6e115d8f9132fe3d026df552c7e8865e"
+    }
+  }
 }
