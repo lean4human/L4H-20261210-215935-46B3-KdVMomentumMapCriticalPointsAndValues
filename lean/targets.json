@@ -24,6 +24,30 @@
           "value": "这项分类确定 KdV 有限维约化中在复区含有临界点的能级，并说明如何用分离后的谱数据识别它们。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero discriminant is excluded by the source. Distinctness is required for the five real roots of the potential, and real repeated roots cannot witness the nonreal separation criterion.",
+        "correspondence": {
+          "conclusion": "Lean asks for both directions of phase reconstruction and critical value membership, and asks for the empty critical locus under the same root hypothesis. The empty critical value set is its image.",
+          "correspondence": "The two quadratic integrals give the ordered real momentum map. The real derivative has rank below two precisely when it is not surjective. A multiple root is expressed by the polynomial and its derivative vanishing together.",
+          "definitions": "Sections 4.1 and 4.2 supply the real cotangent phase coordinates, the companion matrix, the quadratic integrals with signed potentials, and the separation polynomial. Lean expands the remainder and derivative evaluations.",
+          "hypotheses": "The reduction has two configuration coordinates, constant normalizing polynomial one, and a real monic quintic with five distinct real roots. The phase restriction is a strictly negative discriminant.",
+          "reviewer": "site-review-12q8CFAxLqhHCmQc3-gOJ56JkGfu-G8OW83UhZszZxQ",
+          "scope": "The source repeats the same values when comparing its real and complex regions. This review carries the five-real-root setting into the complex case and covers all requests under the number 11.",
+          "source_statement": "Problem 11 on page 30 asks for the critical points of the KdV momentum map over the negative-discriminant region, their critical values, and a criterion in terms of nonreal multiple roots of the stated separation polynomial."
+        },
+        "dependencies": "The correspondence uses the characteristic quadratic, reduction of the potential modulo that quadratic, ordinary polynomial differentiation and the rank criterion for a linear map into a two-dimensional real space.",
+        "domains": "The potential coefficients, phase coordinates and value pair are real. The root of the separation polynomial is complex, with a strict upper-half-plane witness for reconstruction and either nonreal conjugate root for the value criterion.",
+        "evidence": {
+          "audit_sha256": "5cdee9522384de9b2a348b1d6f3b7bdf19b34908b0d2adb7acb2bda12a043b4a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1627650b77060af311c9be061bf3eb7046ec4870b177bf58a7077c227fd63a4b"
+        },
+        "nonvacuity": "Five distinct roots occur for the monic product with roots minus two through two. The open phase region contains the point with configuration coordinates zero and one and both momenta zero. The final emptiness assertion is a substantive classification.",
+        "preparer": "site-publication-416fb2327a92a21991db59ea16c1a54f27c686a7",
+        "reviewer": "site-review-12q8CFAxLqhHCmQc3-gOJ56JkGfu-G8OW83UhZszZxQ",
+        "source_sha256": "0dab71001b945fca53c3ce14fb683dc5cf966745442e036e7f7178f97f413947",
+        "target_digest": "c1dd0ec5da6edd5c4a3db0f2134f6e9c6e115d8f9132fe3d026df552c7e8865e"
+      },
       "source": {
         "authors": [
           "Alexey V. Bolsinov",
@@ -36,7 +60,7 @@
         "revision": "416fb2327a92a21991db59ea16c1a54f27c686a7",
         "sha256": "0dab71001b945fca53c3ce14fb683dc5cf966745442e036e7f7178f97f413947"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c1dd0ec5da6edd5c4a3db0f2134f6e9c6e115d8f9132fe3d026df552c7e8865e"
     }
   }

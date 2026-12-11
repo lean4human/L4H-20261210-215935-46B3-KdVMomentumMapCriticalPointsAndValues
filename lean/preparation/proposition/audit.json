@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Strict inequalities exclude coinciding root witnesses. A nonzero leading coefficient is fixed by monicity and the degree cannot drop.",
+      "clause": "potential-family",
+      "conclusion": "The root hypothesis precedes all three conclusions. The phase and value variables are universally quantified inside that common implication.",
+      "definitions": "Real and complex evaluation represent the same monic quintic through real coefficient casts. Derivative evaluation uses the termwise polynomial derivative.",
+      "dependencies": "Section 4.2 fixes the constant normalizing polynomial and degree. Section 4.1 fixes monicity. This clause uses evaluation and ordering over the reals.",
+      "hypotheses": "The hypothesis requires five distinct real zeros of the potential. A monic polynomial of degree five with those zeros has exactly that set of roots.",
+      "nonvacuity": "The product with roots minus two, minus one, zero, one and two gives explicit coefficients satisfying the hypothesis.",
+      "quantifiers": "All five real coefficients are universal. The five root witnesses are existential and can be sorted in strictly increasing order.",
+      "scope_and_credit": "The real-root condition comes from the potential in the authors’ Section 4.2. The complex-case paragraphs continue with the same system and integral values.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The polynomial formulas for both integrals extend to zero discriminant. The strict regional restriction enters through the critical point predicate.",
+      "clause": "phase-and-momentum-map",
+      "conclusion": "Lean adds the linear remainder coefficient to the first quadratic integral and subtracts the constant coefficient from the second, preserving all signs and the factors of one half.",
+      "definitions": "The characteristic polynomial of the companion matrix is the monic quadratic from the manuscript. Reducing the quintic by it yields the displayed pair of Lean potentials.",
+      "dependencies": "The matrix identity follows from the characteristic quadratic, and the remainder is unique because that quadratic is monic.",
+      "hypotheses": "There are two configuration coordinates and the normalizing polynomial is one, so the potential matrix is obtained directly by evaluating the quintic at the companion matrix.",
+      "nonvacuity": "Each real quadruple gives two real outputs. The potential formulas require neither inverses of configuration coordinates nor division by the discriminant.",
+      "quantifiers": "For every admissible quintic the map is defined at each real quadruple, with its first two entries giving configuration coordinates.",
+      "scope_and_credit": "Both quadratic integrals and the potential signs come from Section 4.1 of the same paper. Section 4.2 determines the KdV specialization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Discriminant zero is outside the region. Both conjugate eigenvalues are nonreal at every point of the region.",
+      "clause": "open-region-criticality",
+      "conclusion": "The critical point predicate is the conjunction of membership in the region and failure of derivative surjectivity.",
+      "definitions": "The strict discriminant inequality selects the open region with two nonreal conjugate eigenvalues. For this polynomial map, non-surjectivity of the real derivative is equivalent to rank below two.",
+      "dependencies": "This correspondence uses smoothness of a real polynomial map and the finite-dimensional characterization of surjectivity by rank.",
+      "hypotheses": "Differentiation is at the specified real phase point. The open-set restriction leaves the full real tangent space at each point in the region.",
+      "nonvacuity": "The phase point with configuration coordinates zero and one and both momenta zero lies in the region. The criticality test remains a separate condition.",
+      "quantifiers": "The predicate tests each real cotangent point. Its derivative is a linear map over the reals from a four-dimensional space to a two-dimensional space.",
+      "scope_and_credit": "The regional restriction is the one in Problem 11. The rank formulation makes the authors’ ordinary critical-point condition explicit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The reconstructed phase has strictly negative discriminant since the chosen root has nonzero imaginary part. The boundary is excluded.",
+      "clause": "point-classification",
+      "conclusion": "In the forward direction a critical phase over the value must be the phase of such a root. In the reverse direction the root and phase equality imply criticality and the specified value.",
+      "definitions": "The phase is reconstructed from twice the negative real part and the squared modulus of the chosen root, with both momenta zero.",
+      "dependencies": "This clause uses the real phase map, the derivative predicate and the simultaneous vanishing conditions defining a multiple root.",
+      "hypotheses": "The common five-root hypothesis is in force. Positivity of the imaginary part selects one representative of a conjugate pair of nonreal roots.",
+      "nonvacuity": "When relating a phase to a conjugate pair the upper-half-plane choice is unique. The final conjunct separately asks for emptiness in the five-root regime.",
+      "quantifiers": "For every real phase point and every real value pair, the target gives a biconditional with existence of an upper-half-plane root.",
+      "scope_and_credit": "The phase reconstruction is the proposed classification of the first request in Problem 11. Its proof is an obligation of the registered target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A real repeated root fails the imaginary-part test. Either member of a conjugate nonreal pair can witness the criterion about values.",
+      "clause": "critical-value-criterion",
+      "conclusion": "The first direction sends any critical preimage to a nonreal multiple root. The converse requires a critical preimage for every real pair with such a root.",
+      "definitions": "The separation polynomial is the root variable times the first value, minus the second value and the potential. Simultaneous vanishing with its derivative expresses a multiple root.",
+      "dependencies": "The criterion uses the momentum image, the complex quintic evaluation and its polynomial derivative, of which only the first integral value contributes to the derivative.",
+      "hypotheses": "The common hypothesis concerns the original potential. Both entries of the tested value pair are real, giving conjugation symmetry for the separation polynomial.",
+      "nonvacuity": "The real value pair is arbitrary. Emptiness of the critical locus forces the target to rule out every nonreal multiple root for these parameters.",
+      "quantifiers": "For every ordered real pair, there exists a critical phase with that image exactly when there exists a nonreal multiple root of its separation polynomial.",
+      "scope_and_credit": "This accounts for both the request to find the critical values and the authors’ question about their characterization by nonreal multiple roots.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The claim concerns the strict negative-discriminant region. It leaves the boundary and the real-eigenvalue problem to their own statements.",
+      "clause": "empty-critical-locus",
+      "conclusion": "The last conjunct specifies the critical locus as empty. Its image is then empty, and the middle biconditional entails absence of nonreal multiple roots at all real value pairs.",
+      "definitions": "The critical locus consists of the points passing the real rank test in the open region, and its critical values are the image of that locus.",
+      "dependencies": "The final conjunct requires ruling out critical points. The supplied derivation relates this to conjugation and incompatible real zero counts for the second derivative.",
+      "hypotheses": "The emptiness obligation is conditional on five distinct real roots of the monic quintic. The assumption remains common to the other two conjuncts.",
+      "nonvacuity": "The coefficient hypothesis and the phase region both have examples. Emptiness is therefore a claim about the derivative and the classification under those hypotheses.",
+      "quantifiers": "For every admissible potential and every real phase point, the target asserts the negation of the critical-point predicate.",
+      "scope_and_credit": "Emptiness is the proposed classification under the stated scope of Problem 11. The frozen manuscript asks for that classification, with the solution supplied as a Lean obligation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1627650b77060af311c9be061bf3eb7046ec4870b177bf58a7077c227fd63a4b",
+  "repository": "lean4human/L4H-20261210-215935-46B3-KdVMomentumMapCriticalPointsAndValues",
+  "reviewer_operation": "site-review-12q8CFAxLqhHCmQc3-gOJ56JkGfu-G8OW83UhZszZxQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed paper asks the three linked questions in Section 4.2, Problem 11. The frozen manuscript retains their real phase space, complex-eigenvalue region, five-root quintic and separated polynomial. The Lean implication uses the common hypothesis and requires point classification, value characterization in both directions, and the empty-locus answer under that hypothesis. The neighboring numbered problems ask about different systems or different geometric data.",
+  "source_digest": "0dab71001b945fca53c3ce14fb683dc5cf966745442e036e7f7178f97f413947",
+  "target_id": "proposition"
+}
